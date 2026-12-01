@@ -136,12 +136,13 @@ export const GAMES_CATALOG = [
     title: 'Neon Tic-Tac-Toe',
     category: '2-Player / AI Duel',
     description: 'Speedy classic Xs and Os. Beat the AI or challenge a friend in hotseat.',
-    priceInr: 10,
-    priceUsd: 0.12,
+    priceInr: 0,
+    priceUsd: 0,
     winRewardCoins: 20,
     accentColor: '#ffe600',
     icon: '⭕',
-    badge: 'Instant Play',
+    badge: 'FREE DEMO',
+    isFreeDemo: true,
   },
 ];
 

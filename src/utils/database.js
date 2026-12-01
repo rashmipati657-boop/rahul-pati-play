@@ -80,6 +80,10 @@ export function saveDatabase(db) {
 // Helper: Check if a game is unlocked with multi-tier fallback
 export function isGameUnlocked(gameId, gameTitle, optionalDb = null) {
   if (!gameId && !gameTitle) return false;
+
+  // Free playable demo game so new visitors can test the arcade before paying
+  if (gameId === 'tic-tac-toe' || gameTitle === 'Neon Tic-Tac-Toe') return true;
+
   const db = optionalDb || loadDatabase();
   const list = db?.playerState?.unlockedGames || [];
 

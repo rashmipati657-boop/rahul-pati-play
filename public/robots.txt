@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rashmipati657-boop.github.io/rahul-pati-play/sitemap.xml

@@ -528,14 +528,18 @@ export default function App() {
                     <div className="p-4 pt-3 border-t border-gray-800/80 bg-[#0d0d1e] flex items-center justify-between">
                       <div>
                         <span className="text-[10px] text-gray-500 block">Entry Price</span>
-                        <div className="flex items-baseline gap-1.5">
-                          <span className="font-arcade text-sm text-neon-green">
-                            ₹{game.priceInr}
-                          </span>
-                          <span className="text-[10px] text-gray-400">
-                            (${game.priceUsd})
-                          </span>
-                        </div>
+                        {game.isFreeDemo ? (
+                          <span className="font-arcade text-sm text-neon-cyan">FREE DEMO</span>
+                        ) : (
+                          <div className="flex items-baseline gap-1.5">
+                            <span className="font-arcade text-sm text-neon-green">
+                              ₹{game.priceInr}
+                            </span>
+                            <span className="text-[10px] text-gray-400">
+                              (${game.priceUsd})
+                            </span>
+                          </div>
+                        )}
                       </div>
 
                       <button
@@ -548,7 +552,7 @@ export default function App() {
                       >
                         {isUnlocked ? (
                           <>
-                            <Play size={14} fill="currentColor" /> PLAY
+                            <Play size={14} fill="currentColor" /> {game.isFreeDemo ? 'PLAY FREE' : 'PLAY'}
                           </>
                         ) : (
                           <>
